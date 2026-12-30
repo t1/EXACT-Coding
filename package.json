@@ -1,0 +1,10 @@
+{
+  "name": "exact-coding-skills",
+  "version": "1.3.0",
+  "private": true,
+  "description": "EXACT Coding workshop TDD skills as a pi package (skills live under .claude/skills)",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": ["./.claude/skills"]
+  }
+}
